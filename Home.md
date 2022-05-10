@@ -1,28 +1,31 @@
-# Flow of ลงทะเบียนจองคิวฉีดยา
+# Flow of ค้นหาหลักสูตร ปริญญาโท
 
 โดยจะเป็นเว็ปที่ผู้ใช้ใช่ในการลงทะเบียนเพื่อทำการลงทะเบียนในการจองคิวฉีดยา Covid-19
 มี features หลัก ๆ ดังนี้
 
-* Features: ระบุหมายเลขโทรศัพท์เพื่อเข้าลงทะเบียน
-* Features: ลงทะเบียนข้อมูลรับวัคซีน
-* Features: ตรวจสอบข้อมูล
+* Features: กรอกข้อมูลลงฟอร์มเพื่อ Filter ข้อมูล
+* Features: Login/ Register
+* Features: สมัครหลักสูตร
 
-# Features: ระบุหมายเลขโทรศัพท์
-โดยจะเป็น Features ที่ผู้ใช้จะต้อง
+# Features ที่สนใจจะทำ Login/ Register
+
 ## User Flow
-1.ผู้ใช้เข้าสู่หน้าลงทะเบียนเข้าจองคิวฉีดยา และทำการกดปุ่มเพื่อลงทะเบียน
 
-<img src="https://sv1.picz.in.th/images/2022/05/10/Htzilb.png" alt="Htzilb.png" border="0">
+<img src="https://sv1.picz.in.th/images/2022/05/10/HtZeFP.jpg" alt="Htzilb.png" border="0">
+## โดยจะให้ใส่ Email และ Password ใส่เข้าใช้งาน ในการสมัครหลักสูตรต่าง
 
-2.จากนั้นทำการลงข้อมูลเบอร์โทรศัพท์เพื่่อเช็กข้อมูลเบอร์โทรในDatabase
+## UI Flow
+<img src="https://sv1.picz.in.th/images/2022/05/10/Ht1iol.jpg" alt="Htzilb.png" border="0">
+## ล็อคอินเข้าสู่ระบบ
+<img src="https://sv1.picz.in.th/images/2022/05/10/Ht1iol.jpg" alt="Htzilb.png" border="0">
+## สมัครสมาชิก
+<img src="https://sv1.picz.in.th/images/2022/05/10/HtcbuZ.jpg" alt="Htzilb.png" border="0">
 
-<img src="https://sv1.picz.in.th/images/2022/05/10/HtzRGf.png" alt="HtzRGf.png" border="0">
 
-3.ทำการส่งข้อมูล OTP ไปยังเบอร์ที่กำหนด
 
-<img src="https://sv1.picz.in.th/images/2022/05/10/HtzQBa.png" alt="HtzQBa.png" border="0">
 
-4.ลงข้อมูล OTP เพื่อเข้าสู่หน้าลงทะเบียน
+
+
 ## UI Flow
 ## Acceptance Test
 # Features: ลงทะเบียนข้อมูลรับวัคซีน
