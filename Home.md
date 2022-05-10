@@ -32,9 +32,10 @@
 
 
 #Acceptance test
-test|name
-:---: | :---:
-dasdsa|dsadsa
+Case No.|Case name|Input|Test Result
+:---: | :---:| :---:| :---:| :---:
+1|ไม่ใส่ข้อมูล|email "",password ""|กรุณาพิมพ์ข้อความ
+
 
 
 
