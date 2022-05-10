@@ -21,4 +21,12 @@
 ### สมัครสมาชิก
 
 
+# Technical
+## frontend
+### จะใช้ในส่วนของ VueJs เพื่อเป็น Framework สำหรับแสดงผล HTML และส่งคำสั่งด้วย axios
+## backend
+### จะใช้ในส่วนของ Express ทำเป็น RestApi
+## Database
+### ใช้เป็น Mongodb บน Clound 
+
 
