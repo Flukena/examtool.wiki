@@ -32,9 +32,20 @@
 
 
 #Acceptance test
+## Login
 Case No.|Case name|Input|Test Result
-:---: | :---:| :---:| :---:| :---:
+:---: | :---:| :---:| :---:|
 1|ไม่ใส่ข้อมูล|email "",password ""|กรุณาพิมพ์ข้อความ
+2|ใส่ข้อมูลผิด|email"xxx@kmtila.ac.th",password"123456"| ไม่มีข้อมูลผู้ใช้
+3| ใส่ข้อมูลถูกต้อง|email"62070195@kmtil.ac.th", password"123456"| เข้าสู่ระบบสำเร็จ
+
+## Register
+Case No.|Case name|Input|Test Result
+:---: | :---:| :---:| :---:|
+1|ไม่ใส่ข้อมูล|email "",password ""|กรุณาพิมพ์ข้อความ
+2|ใส่ข้อมูลผิด|email"xxx@kmtila.ac.th",password"123456"| ไม่มีข้อมูลผู้ใช้
+3| ใส่ข้อมูลถูกต้อง|email"62070195@kmtil.ac.th", password"123456"| สมัครสมาชิกสำเร็จ
+
 
 
 
